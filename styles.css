@@ -265,6 +265,19 @@ html, body {
   white-space: nowrap;
 }
 
+.creature-tag {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 2px 7px;
+  border-radius: 99px;
+  background: rgba(212, 166, 76, 0.18);
+  border: 1px solid rgba(212, 166, 76, 0.45);
+  color: #f0cf84;
+  white-space: nowrap;
+}
+
 .phase-sub {
   color: var(--muted);
   white-space: nowrap;

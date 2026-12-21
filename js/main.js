@@ -17,6 +17,7 @@ const els = {
   foldsCount: document.getElementById('foldsCount'),
   chargeFill: document.getElementById('chargeFill'),
   chargeText: document.getElementById('chargeText'),
+  footerCreature: document.getElementById('footerCreature'),
   footerTitle: document.getElementById('footerTitle'),
   footerHint: document.getElementById('footerHint'),
   btnPulse: document.getElementById('btnPulse'),
@@ -165,6 +166,7 @@ function updateHud() {
 
   els.hudPhaseBadge.textContent = `${lvl.actLabel} · ${lvl.id} / ${LEVELS.length}`;
   els.btnPhases.textContent = `Phases (${Object.keys(app.progress.stars).length}/${LEVELS.length})`;
+  els.footerCreature.textContent = (lvl.creatureType || 'crane').toUpperCase();
   els.footerTitle.textContent = `Phase ${lvl.id} · ${lvl.title}`;
   els.footerHint.textContent = lvl.hint || lvl.subtitle;
 
