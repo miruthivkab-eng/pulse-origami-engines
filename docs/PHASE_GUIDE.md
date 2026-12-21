@@ -108,3 +108,26 @@ Complete verified reference for all 30 phases across Level 1 (Awakening Room) an
 - **Pulse Budget:** 2 | **Fold Limit:** Unlimited | **Blockers:** 0
 - **Objective:** Unite auto-flip, relay, splitter, and polarity to complete Level 1!
 - **Tip:** Fold the first crease South so Pulse 1 unlocks the vault & charges Cobalt.
+
+## Level 2 — Kinetic Sanctum (Phases 16–30)
+
+### Phase 16: Moving Shutter
+- **Stage:** LEVEL 2 · ADVANCED STAGE
+- **Creature:** moth
+- **Pulse Budget:** 2 | **Fold Limit:** Unlimited | **Blockers:** 1
+- **Objective:** A slate obsidian blocker glides across the corridor. Time your pulse to slip past.
+- **Tip:** Fold East, watch the shutter reach top or bottom, then pulse!
+
+### Phase 17: Twin Pendulums
+- **Stage:** LEVEL 2 · KINETIC SANCTUM
+- **Creature:** moth
+- **Pulse Budget:** 2 | **Fold Limit:** Unlimited | **Blockers:** 2
+- **Objective:** Two synchronized blades guard the bridge. Fold East and thread both cleanly.
+- **Tip:** Align the crease East, then wait for both blades to sweep apart.
+
+### Phase 18: Fold Ration
+- **Stage:** LEVEL 2 · KINETIC SANCTUM
+- **Creature:** beetle
+- **Pulse Budget:** 2 | **Fold Limit:** 2 | **Blockers:** 1
+- **Objective:** Resource limit active: only 2 manual folds allowed to bypass the sentinel.
+- **Tip:** Flip only the two creases along the true route before firing.
