@@ -131,3 +131,24 @@ Complete verified reference for all 30 phases across Level 1 (Awakening Room) an
 - **Pulse Budget:** 2 | **Fold Limit:** 2 | **Blockers:** 1
 - **Objective:** Resource limit active: only 2 manual folds allowed to bypass the sentinel.
 - **Tip:** Flip only the two creases along the true route before firing.
+
+### Phase 19: Blinking Gatehouse
+- **Stage:** LEVEL 2 · KINETIC SANCTUM
+- **Creature:** moth
+- **Pulse Budget:** 2 | **Fold Limit:** Unlimited | **Blockers:** 1
+- **Objective:** A rhythmic shutter snaps open and shut directly across the capacitor release.
+- **Tip:** Account for the 0.6s capacitor delay when firing into the gate.
+
+### Phase 20: Mirror Shutters
+- **Stage:** LEVEL 2 · KINETIC SANCTUM
+- **Creature:** moth
+- **Pulse Budget:** 2 | **Fold Limit:** Unlimited | **Blockers:** 2
+- **Objective:** Both split branches face mirrored obsidian blades. Wait for the wide beat.
+- **Tip:** Fold the entry crease into the prism, then strike when both blades retract.
+
+### Phase 21: Crimson Vault
+- **Stage:** LEVEL 2 · KINETIC SANCTUM
+- **Creature:** moth
+- **Pulse Budget:** 2 | **Fold Limit:** 2 | **Blockers:** 1
+- **Objective:** Tight fold budget (2 folds) with polarity split and a patrolling shutter.
+- **Tip:** Slip the pulse past the sliding blade to charge both cores at once.
