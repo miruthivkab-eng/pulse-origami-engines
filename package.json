@@ -1,0 +1,18 @@
+{
+  "name": "pulse-origami-engines",
+  "version": "1.0.0",
+  "description": "Pulse-driven 2D origami simulation game with 2 featured levels and 30 verified-solvable phases.",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/verify_levels.mjs && node tests/unit_engine.mjs",
+    "verify": "node tests/verify_levels.mjs",
+    "unit": "node tests/unit_engine.mjs",
+    "start": "npx --yes serve ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/miruthivkab-eng/pulse-origami-engines.git"
+  },
+  "author": "miruthivkab <miruthivkab@gmail.com>",
+  "license": "MIT"
+}
