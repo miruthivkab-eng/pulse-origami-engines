@@ -54,10 +54,13 @@ Send timed waves through connected folded surfaces, harmonic prisms, hourglass c
 
 ## Run Locally & Verify
 
-Run the automated verifier (uses Node.js):
+Run the full automated verification & unit test suite (uses Node.js):
 
 ```bash
+npm test
+# or individually:
 node tests/verify_levels.mjs
+node tests/unit_engine.mjs
 ```
 
 Because the game uses ES modules (`type="module"`), serve the folder over HTTP:
@@ -67,6 +70,11 @@ npx serve .
 ```
 
 Or deploy directly via **GitHub Pages** from the `main` branch root.
+
+## Documentation
+- [Mechanics Reference](docs/MECHANICS.md) — node types, polarity, sync windows, and moving blockers
+- [30-Phase Guide](docs/PHASE_GUIDE.md) — stage-by-stage budgets, objectives, and tips
+- [Contributing Guide](CONTRIBUTING.md) — how to add or tune phases and run checks
 
 ---
 
