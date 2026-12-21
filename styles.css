@@ -534,6 +534,20 @@ kbd {
   border: 1px solid rgba(110, 75, 20, 0.18);
 }
 
+.help-list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  text-align: left;
+  font-size: 13px;
+  color: #3a3228;
+  background: rgba(255, 255, 255, 0.62);
+  border: 1px solid rgba(110, 75, 20, 0.2);
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin-bottom: 18px;
+}
+
 .dot {
   width: 9px;
   height: 9px;

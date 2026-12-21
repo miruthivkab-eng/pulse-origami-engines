@@ -45,6 +45,7 @@
         <button class="btn" id="btnHint" title="Toggle live route preview (H)">Path</button>
         <button class="btn" id="btnSlow" title="Toggle 0.5x precision slow motion (S)">0.5×</button>
         <button class="btn" id="btnMute" title="Toggle audio (M)">SFX</button>
+        <button class="btn" id="btnHelp" title="Controls help (?)">?</button>
         <button class="btn" id="btnPhases" title="Open 30-phase map (P)">Phases (30)</button>
         <button class="btn btn-gold" id="btnRestart" title="Instant restart (R)">Restart</button>
       </div>
@@ -115,6 +116,27 @@
           <div class="card-actions">
             <button class="btn btn-primary" id="btnLoseRetry">Restart Phase (R)</button>
             <button class="btn" id="btnLoseMap">All 30 Phases</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Controls Help Modal -->
+      <section class="overlay hidden" id="helpOverlay">
+        <div class="card">
+          <div class="card-kicker">Controls & Mechanics</div>
+          <h2 class="card-title" style="font-size:24px;">Quick Reference</h2>
+          <div class="help-list">
+            <div><strong>Click / Space / E</strong> — Fire active emitter pulse</div>
+            <div><strong>1–4 / Tab</strong> — Select or fire specific emitters</div>
+            <div><strong>Click / F / Enter</strong> — Flip selected origami fold panel</div>
+            <div><strong>WASD / Arrows</strong> — Move brass selection reticle</div>
+            <div><strong>H</strong> — Toggle live conduit path preview</div>
+            <div><strong>S</strong> — Toggle 0.5× precision slow motion</div>
+            <div><strong>R</strong> — Instant restart current phase</div>
+            <div><strong>P</strong> — Open 30-phase map · <strong>M</strong> — Mute audio</div>
+          </div>
+          <div class="card-actions">
+            <button class="btn btn-primary" id="btnCloseHelp">Got It</button>
           </div>
         </div>
       </section>

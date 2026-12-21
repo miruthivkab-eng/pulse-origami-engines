@@ -23,11 +23,13 @@ const els = {
   btnHint: document.getElementById('btnHint'),
   btnSlow: document.getElementById('btnSlow'),
   btnMute: document.getElementById('btnMute'),
+  btnHelp: document.getElementById('btnHelp'),
   btnPhases: document.getElementById('btnPhases'),
   btnRestart: document.getElementById('btnRestart'),
   titleOverlay: document.getElementById('titleOverlay'),
   winOverlay: document.getElementById('winOverlay'),
   loseOverlay: document.getElementById('loseOverlay'),
+  helpOverlay: document.getElementById('helpOverlay'),
   mapOverlay: document.getElementById('mapOverlay'),
   winKicker: document.getElementById('winKicker'),
   winTitle: document.getElementById('winTitle'),
@@ -48,6 +50,7 @@ const els = {
   btnJumpL1: document.getElementById('btnJumpL1'),
   btnJumpL2: document.getElementById('btnJumpL2'),
   btnResetProgress: document.getElementById('btnResetProgress'),
+  btnCloseHelp: document.getElementById('btnCloseHelp'),
   btnCloseMap: document.getElementById('btnCloseMap'),
 };
 
@@ -273,6 +276,7 @@ function openPhaseMap() {
 
 function closeAllDrawers() {
   els.mapOverlay.classList.add('hidden');
+  els.helpOverlay.classList.add('hidden');
 }
 
 function getInteractiveNodes() {
@@ -372,6 +376,11 @@ window.addEventListener('keydown', (e) => {
   if (key === 'p') {
     if (els.mapOverlay.classList.contains('hidden')) openPhaseMap();
     else closeAllDrawers();
+    return;
+  }
+
+  if (key === '?') {
+    els.helpOverlay.classList.toggle('hidden');
     return;
   }
 
@@ -477,6 +486,11 @@ els.btnStartL2.addEventListener('click', () => {
   loadPhase(15); // Phase 16 = Level 2 Advanced Stage
 });
 els.btnOpenMapFromTitle.addEventListener('click', openPhaseMap);
+els.btnHelp.addEventListener('click', () => {
+  els.mapOverlay.classList.add('hidden');
+  els.helpOverlay.classList.toggle('hidden');
+});
+els.btnCloseHelp.addEventListener('click', () => els.helpOverlay.classList.add('hidden'));
 els.btnPhases.addEventListener('click', openPhaseMap);
 els.btnJumpL1.addEventListener('click', () => {
   app.started = true;
