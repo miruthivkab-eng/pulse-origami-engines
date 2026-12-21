@@ -92,4 +92,51 @@ function runFor(sim, sec) {
   assert.equal(sim.state.status, 'lost', 'Wrong polarity should fail when pulse depleted');
 }
 
-console.log('Unit tests passed (folds, splitter, capacitor, inverter, polarity).');
+// 3. Relay unlocks locked fold & moving blocker shatters wave
+{
+  const sim = createSimulation({
+    id: 904,
+    act: 2,
+    actLabel: 'TEST',
+    title: 'Relay And Blocker',
+    maxPulses: 2,
+    nodes: [
+      { type: 'emitter', col: 0, row: 2, dir: 'E', color: 'vermilion' },
+      { type: 'relay', col: 1, row: 2, targets: ['gate1', 'shut1'], pairs: [['W', 'E']] },
+      { type: 'fold', col: 2, row: 2, states: [[['W', 'N']], [['W', 'E']]], initialState: 0, id: 'gate1', locked: true },
+      { type: 'creature', col: 4, row: 2, required: 1, ports: ['W'], color: 'any' },
+      { type: 'pipe', col: 3, row: 2, pairs: [['W', 'E']] },
+    ],
+    blockers: [
+      { kind: 'shutter', col: 3, row: 2, period: 2, phase: 0, duty: 1, id: 'shut1', startOpen: false },
+    ],
+  });
+
+  sim.fireEmitter(0);
+  runFor(sim, 2.8);
+  assert.equal(sim.getNode(2, 2).state, 1, 'Relay must toggle locked fold open');
+  assert.equal(sim.state.blockers[0].relayOpen, true, 'Relay must open sealed shutter');
+  assert.equal(sim.state.status, 'won', 'Wave should glide through unlocked fold and shutter');
+
+  // Verify closed shutter blocks a wave
+  const blockedSim = createSimulation({
+    id: 905,
+    act: 2,
+    actLabel: 'TEST',
+    title: 'Blocked Wave',
+    maxPulses: 1,
+    nodes: [
+      { type: 'emitter', col: 0, row: 2, dir: 'E', color: 'vermilion' },
+      { type: 'pipe', col: 1, row: 2, pairs: [['W', 'E']] },
+      { type: 'creature', col: 2, row: 2, required: 1, ports: ['W'], color: 'any' },
+    ],
+    blockers: [
+      { kind: 'shutter', col: 1, row: 2, period: 10, phase: 0, duty: 1 },
+    ],
+  });
+  blockedSim.fireEmitter(0);
+  runFor(blockedSim, 1.5);
+  assert.equal(blockedSim.state.status, 'lost', 'Closed shutter must shatter wave and trigger lose state');
+}
+
+console.log('Unit tests passed (folds, splitter, capacitor, inverter, polarity, relay, blockers).');
