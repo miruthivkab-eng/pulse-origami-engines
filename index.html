@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pulse Origami Engines — 30-Phase Mechanical Simulation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Compact Top HUD -->
+    <header class="hud-bar">
+      <div class="brand-block">
+        <div class="brand-emblem"><span>折</span></div>
+        <div>
+          <div class="brand-title">PULSE ORIGAMI ENGINES</div>
+          <div class="phase-badge" id="hudPhaseBadge">LEVEL 1 · PHASE 1 / 30</div>
+        </div>
+      </div>
+
+      <div class="hud-stats">
+        <div class="stat-chip" title="Remaining Pulses">
+          <span class="stat-label">Pulses</span>
+          <div class="pulse-pips" id="pulsePips"></div>
+          <span class="stat-val" id="pulsesCount">3</span>
+        </div>
+
+        <div class="stat-chip" id="foldsChip" title="Manual Fold Limit" style="display:none;">
+          <span class="stat-label">Folds</span>
+          <span class="stat-val" id="foldsCount">2</span>
+        </div>
+
+        <div class="stat-chip" title="Mechanical Creature Core Charge">
+          <span class="stat-label">Core</span>
+          <div class="charge-bar"><div class="charge-fill" id="chargeFill"></div></div>
+          <span class="stat-val" id="chargeText">0%</span>
+        </div>
+      </div>
+
+      <div class="hud-actions">
+        <button class="btn" id="btnPulse" title="Fire active emitter (Space)">Pulse</button>
+        <button class="btn" id="btnHint" title="Toggle live route preview (H)">Path</button>
+        <button class="btn" id="btnSlow" title="Toggle 0.5x precision slow motion (S)">0.5×</button>
+        <button class="btn" id="btnMute" title="Toggle audio (M)">SFX</button>
+        <button class="btn" id="btnPhases" title="Open 30-phase map (P)">Phases (30)</button>
+        <button class="btn btn-gold" id="btnRestart" title="Instant restart (R)">Restart</button>
+      </div>
+    </header>
+
+    <!-- Single-Screen Canvas Stage -->
+    <main class="stage-wrap">
+      <canvas id="gameCanvas" aria-label="Pulse Origami Engines game board"></canvas>
+
+      <!-- Title Overlay -->
+      <section class="overlay" id="titleOverlay">
+        <div class="card">
+          <div class="card-kicker">Hard Simulation · 2 Featured Levels · 30 Phases</div>
+          <h1 class="card-title">Pulse Origami Engines</h1>
+          <p class="card-desc">
+            Send timed waves through connected folded surfaces to awaken mechanical origami creatures.
+            Master calm crease routing in <strong>Level 1</strong>, then survive moving obsidian shutters and tight resource limits in <strong>Level 2</strong>.
+          </p>
+          <div class="legend-row">
+            <span class="legend-item"><span class="dot" style="background:#d64527"></span>Emitter (Pulse)</span>
+            <span class="legend-item"><span class="dot" style="background:#d4a64c"></span>Fold Panel</span>
+            <span class="legend-item"><span class="dot" style="background:#2161a8"></span>Inverter</span>
+            <span class="legend-item"><span class="dot" style="background:#1d7a5b"></span>Relay</span>
+            <span class="legend-item"><span class="dot" style="background:#292e36"></span>Moving Blocker</span>
+          </div>
+          <div class="card-actions">
+            <button class="btn btn-primary" id="btnStartL1">Start Level 1 (Phase 1)</button>
+            <button class="btn btn-gold" id="btnStartL2">Level 2 (Phase 16)</button>
+            <button class="btn" id="btnOpenMapFromTitle">All 30 Phases</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Win Overlay -->
+      <section class="overlay hidden" id="winOverlay">
+        <div class="card">
+          <div class="card-kicker" id="winKicker">PHASE CLEARED</div>
+          <h2 class="card-title" id="winTitle">Creature Awakened</h2>
+          <div class="stars-row" id="winStars">★★★</div>
+          <div class="result-grid">
+            <div class="result-cell">
+              <div class="lbl">Pulses Used</div>
+              <div class="val" id="winPulses">1 / 3</div>
+            </div>
+            <div class="result-cell">
+              <div class="lbl">Folds</div>
+              <div class="val" id="winFolds">1</div>
+            </div>
+            <div class="result-cell">
+              <div class="lbl">Cleared</div>
+              <div class="val" id="winCleared">1 / 30</div>
+            </div>
+          </div>
+          <div class="card-actions">
+            <button class="btn btn-primary" id="btnNextPhase">Next Phase (N)</button>
+            <button class="btn" id="btnWinReplay">Replay (R)</button>
+            <button class="btn" id="btnWinMap">All 30 Phases</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Lose Overlay -->
+      <section class="overlay hidden" id="loseOverlay">
+        <div class="card">
+          <div class="card-kicker" style="color:#9e2f19;">SIMULATION HALTED</div>
+          <h2 class="card-title">Engine Depleted</h2>
+          <p class="card-desc" id="loseReason">Pulse depleted — creature core remains underpowered.</p>
+          <div class="card-actions">
+            <button class="btn btn-primary" id="btnLoseRetry">Restart Phase (R)</button>
+            <button class="btn" id="btnLoseMap">All 30 Phases</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 30-Phase Selector Drawer -->
+      <section class="overlay hidden" id="mapOverlay">
+        <div class="card wide">
+          <div class="drawer-header">
+            <div>
+              <div class="card-kicker" style="margin-bottom:2px;">Progress Saved Locally</div>
+              <h2 class="card-title" style="font-size:22px; margin:0;">Select Phase (1–30)</h2>
+            </div>
+            <button class="btn" id="btnCloseMap">Close (Esc)</button>
+          </div>
+          <div class="drawer-scroll" id="phaseMapContainer"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Compact Footer Strip -->
+    <footer class="footer-bar">
+      <div class="phase-info">
+        <span class="phase-name" id="footerTitle">Phase 1 · First Crease</span>
+        <span class="phase-sub" id="footerHint">Click the Fold Panel (or F) so the gold arrow connects East, then press Space.</span>
+      </div>
+      <div class="keycaps">
+        <span><kbd>Click</kbd>/<kbd>Space</kbd> Pulse</span>
+        <span><kbd>Click</kbd>/<kbd>F</kbd> Fold</span>
+        <span><kbd>1</kbd>-<kbd>2</kbd> Emitters</span>
+        <span><kbd>WASD</kbd> Select</span>
+        <span><kbd>H</kbd> Path</span>
+        <span><kbd>R</kbd> Restart</span>
+      </div>
+    </footer>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
