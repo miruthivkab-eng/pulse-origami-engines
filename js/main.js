@@ -45,6 +45,8 @@ const els = {
   btnWinMap: document.getElementById('btnWinMap'),
   btnLoseRetry: document.getElementById('btnLoseRetry'),
   btnLoseMap: document.getElementById('btnLoseMap'),
+  btnJumpL1: document.getElementById('btnJumpL1'),
+  btnJumpL2: document.getElementById('btnJumpL2'),
   btnCloseMap: document.getElementById('btnCloseMap'),
 };
 
@@ -472,6 +474,18 @@ els.btnStartL2.addEventListener('click', () => {
 });
 els.btnOpenMapFromTitle.addEventListener('click', openPhaseMap);
 els.btnPhases.addEventListener('click', openPhaseMap);
+els.btnJumpL1.addEventListener('click', () => {
+  app.started = true;
+  els.titleOverlay.classList.add('hidden');
+  closeAllDrawers();
+  loadPhase(0);
+});
+els.btnJumpL2.addEventListener('click', () => {
+  app.started = true;
+  els.titleOverlay.classList.add('hidden');
+  closeAllDrawers();
+  loadPhase(15);
+});
 els.btnCloseMap.addEventListener('click', closeAllDrawers);
 els.btnRestart.addEventListener('click', () => loadPhase(app.phaseIndex));
 els.btnPulse.addEventListener('click', () => {
