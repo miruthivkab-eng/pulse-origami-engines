@@ -247,12 +247,14 @@ function openPhaseMap() {
       tile.className = 'phase-tile';
       if (idx === app.phaseIndex) tile.classList.add('current');
       if (st > 0) tile.classList.add('cleared');
+      const best = app.progress.bestPulses[lvl.id];
       tile.innerHTML = `
         <div class="num">
           <span>#${lvl.id}</span>
           <span class="tstars">${st > 0 ? '★'.repeat(st) : '·'}</span>
         </div>
         <div class="tname">${lvl.title}</div>
+        ${best !== undefined ? `<div class="tmeta">Best: ${best}/${lvl.maxPulses}p</div>` : ''}
       `;
       tile.addEventListener('click', () => {
         app.started = true;

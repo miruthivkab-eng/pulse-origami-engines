@@ -507,6 +507,13 @@ kbd {
   letter-spacing: 1px;
 }
 
+.phase-tile .tmeta {
+  font-size: 10px;
+  color: var(--jade);
+  font-weight: 700;
+  margin-top: 2px;
+}
+
 .legend-row {
   display: flex;
   flex-wrap: wrap;
