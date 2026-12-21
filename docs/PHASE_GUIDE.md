@@ -173,3 +173,24 @@ Complete verified reference for all 30 phases across Level 1 (Awakening Room) an
 - **Pulse Budget:** 2 | **Fold Limit:** Unlimited | **Blockers:** 1
 - **Objective:** Tight sync window (0.72s) across uneven paths guarded by a blinking shutter.
 - **Tip:** Turn the lower corner North, then launch when the shutter is about to open.
+
+### Phase 25: Double Lock
+- **Stage:** LEVEL 2 · KINETIC SANCTUM
+- **Creature:** moth
+- **Pulse Budget:** 3 | **Fold Limit:** Unlimited | **Blockers:** 2
+- **Objective:** One relay toggles BOTH a locked crease and a sealed obsidian gate.
+- **Tip:** Fold South first to trip the relay, then thread the blade on the upper row.
+
+### Phase 26: Harmonic Pendulums
+- **Stage:** LEVEL 2 · KINETIC SANCTUM
+- **Creature:** moth
+- **Pulse Budget:** 2 | **Fold Limit:** Unlimited | **Blockers:** 2
+- **Objective:** Two emitters cross one origami crease into blade-guarded polarized cores.
+- **Tip:** Flip the center double-crease, then fire Emitter 1 (Vermilion) & Emitter 2 (Cobalt) on beat.
+
+### Phase 27: Serpentine Gauntlet
+- **Stage:** LEVEL 2 · KINETIC SANCTUM
+- **Creature:** leviathan
+- **Pulse Budget:** 2 | **Fold Limit:** 3 | **Blockers:** 3
+- **Objective:** Three staggered blinking shutters protect the high-speed inner coil.
+- **Tip:** The shutters cycle harmoniously — watch the opening ripple from left to right.
