@@ -66,3 +66,24 @@ Complete verified reference for all 30 phases across Level 1 (Awakening Room) an
 - **Pulse Budget:** 2 | **Fold Limit:** Unlimited | **Blockers:** 0
 - **Objective:** Combine an auto-flip crease with a prism splitter to power three cores.
 - **Tip:** Flip the lower crease East before launching your two pulses.
+
+### Phase 10: Staggered Choir
+- **Stage:** LEVEL 1 · AWAKENING ROOM
+- **Creature:** beetle
+- **Pulse Budget:** 2 | **Fold Limit:** Unlimited | **Blockers:** 0
+- **Objective:** Two waves enter at different speeds; align them inside the tight sync window.
+- **Tip:** Send the upper wave down through the capacitor, then the lower straight East.
+
+### Phase 11: Polar Symmetry
+- **Stage:** LEVEL 1 · AWAKENING ROOM
+- **Creature:** moth
+- **Pulse Budget:** 2 | **Fold Limit:** Unlimited | **Blockers:** 0
+- **Objective:** Inverters flip wave polarity between Vermilion and Cobalt.
+- **Tip:** Route one branch through the cobalt inverter so both cores match.
+
+### Phase 12: Alternating Tide
+- **Stage:** LEVEL 1 · AWAKENING ROOM
+- **Creature:** moth
+- **Pulse Budget:** 2 | **Fold Limit:** Unlimited | **Blockers:** 0
+- **Objective:** Use an auto-flip panel to feed one core straight and the next through an inverter.
+- **Tip:** Set the bottom crease East so the second wave hits the cobalt core.
