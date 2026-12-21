@@ -47,6 +47,7 @@ const els = {
   btnLoseMap: document.getElementById('btnLoseMap'),
   btnJumpL1: document.getElementById('btnJumpL1'),
   btnJumpL2: document.getElementById('btnJumpL2'),
+  btnResetProgress: document.getElementById('btnResetProgress'),
   btnCloseMap: document.getElementById('btnCloseMap'),
 };
 
@@ -487,6 +488,11 @@ els.btnJumpL2.addEventListener('click', () => {
   els.titleOverlay.classList.add('hidden');
   closeAllDrawers();
   loadPhase(15);
+});
+els.btnResetProgress.addEventListener('click', () => {
+  app.progress = { stars: {}, bestPulses: {} };
+  saveProgress(app.progress);
+  openPhaseMap();
 });
 els.btnCloseMap.addEventListener('click', closeAllDrawers);
 els.btnRestart.addEventListener('click', () => loadPhase(app.phaseIndex));
