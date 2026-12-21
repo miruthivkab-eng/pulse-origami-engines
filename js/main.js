@@ -34,6 +34,7 @@ const els = {
   winKicker: document.getElementById('winKicker'),
   winTitle: document.getElementById('winTitle'),
   winStars: document.getElementById('winStars'),
+  winNote: document.getElementById('winNote'),
   winPulses: document.getElementById('winPulses'),
   winFolds: document.getElementById('winFolds'),
   winCleared: document.getElementById('winCleared'),
@@ -216,6 +217,9 @@ function onPhaseWin(info) {
   els.winKicker.textContent = lvl.id === 30 ? 'GRAND AUTOMATON AWAKENED' : `PHASE ${lvl.id} / 30 CLEARED`;
   els.winTitle.textContent = lvl.id === 30 ? 'Origami Leviathan Powered!' : `${lvl.title} Complete`;
   els.winStars.textContent = '★'.repeat(info.stars) + '☆'.repeat(3 - info.stars);
+  els.winNote.textContent = info.stars === 3
+    ? `Perfect efficiency — ${info.pulsesLeft} pulse${info.pulsesLeft === 1 ? '' : 's'} spared!`
+    : `Finish with ${lvl.threeStarSpare ?? 1}+ spare pulse(s) for 3 stars.`;
   els.winPulses.textContent = `${info.pulsesUsed} / ${info.maxPulses}`;
   els.winFolds.textContent = `${info.foldsUsed}`;
   els.winCleared.textContent = `${clearedCount} / ${LEVELS.length}`;
