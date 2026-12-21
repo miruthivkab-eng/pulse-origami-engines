@@ -194,3 +194,24 @@ Complete verified reference for all 30 phases across Level 1 (Awakening Room) an
 - **Pulse Budget:** 2 | **Fold Limit:** 3 | **Blockers:** 3
 - **Objective:** Three staggered blinking shutters protect the high-speed inner coil.
 - **Tip:** The shutters cycle harmoniously — watch the opening ripple from left to right.
+
+### Phase 28: Clockwork Choir
+- **Stage:** LEVEL 2 · KINETIC SANCTUM
+- **Creature:** leviathan
+- **Pulse Budget:** 2 | **Fold Limit:** Unlimited | **Blockers:** 2
+- **Objective:** One pulse splits across two capacitors & an inverter to wake three cores!
+- **Tip:** Align the outer branch folds, then fire when both blades sweep outward.
+
+### Phase 29: Razor Margin
+- **Stage:** LEVEL 2 · KINETIC SANCTUM
+- **Creature:** leviathan
+- **Pulse Budget:** 2 | **Fold Limit:** Unlimited | **Blockers:** 2
+- **Objective:** Exact pulse budget: 2 pulses, 2 emitters, zero wasted energy.
+- **Tip:** Align both lanes first, fire Emitter 1 to unlock Cobalt, then time Emitter 2!
+
+### Phase 30: Origami Leviathan
+- **Stage:** PHASE 30 · GRAND FINALE
+- **Creature:** leviathan
+- **Pulse Budget:** 3 | **Fold Limit:** Unlimited | **Blockers:** 3
+- **Objective:** Awaken the Leviathan: polar cores, relay seal, crossover fold, and triple shutters.
+- **Tip:** Flip the center crease & West fold, fire Emitter 1 to open the seal, then launch Emitter 2!
