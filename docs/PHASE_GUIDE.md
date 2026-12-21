@@ -87,3 +87,24 @@ Complete verified reference for all 30 phases across Level 1 (Awakening Room) an
 - **Pulse Budget:** 2 | **Fold Limit:** Unlimited | **Blockers:** 0
 - **Objective:** Use an auto-flip panel to feed one core straight and the next through an inverter.
 - **Tip:** Set the bottom crease East so the second wave hits the cobalt core.
+
+### Phase 13: Brass Relay
+- **Stage:** LEVEL 1 · AWAKENING ROOM
+- **Creature:** moth
+- **Pulse Budget:** 2 | **Fold Limit:** Unlimited | **Blockers:** 0
+- **Objective:** Locked folds cannot be clicked. Strike the teal relay to snap them open.
+- **Tip:** Flip the top fold South so Pulse 1 hits the relay; then Pulse 2 glides East!
+
+### Phase 14: Crossover Loom
+- **Stage:** LEVEL 1 · AWAKENING ROOM
+- **Creature:** moth
+- **Pulse Budget:** 2 | **Fold Limit:** Unlimited | **Blockers:** 0
+- **Objective:** Two emitters share one double-crease origami panel. Keys 1 & 2 fire each.
+- **Tip:** Flip the center double-crease so Vermilion crosses to the right and Cobalt to the bottom.
+
+### Phase 15: Grand Origami Crane
+- **Stage:** LEVEL 1 · FINALE
+- **Creature:** moth
+- **Pulse Budget:** 2 | **Fold Limit:** Unlimited | **Blockers:** 0
+- **Objective:** Unite auto-flip, relay, splitter, and polarity to complete Level 1!
+- **Tip:** Fold the first crease South so Pulse 1 unlocks the vault & charges Cobalt.
