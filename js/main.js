@@ -160,6 +160,7 @@ function updateHud() {
   const lvl = sim.state.level;
 
   els.hudPhaseBadge.textContent = `${lvl.actLabel} · ${lvl.id} / ${LEVELS.length}`;
+  els.btnPhases.textContent = `Phases (${Object.keys(app.progress.stars).length}/${LEVELS.length})`;
   els.footerTitle.textContent = `Phase ${lvl.id} · ${lvl.title}`;
   els.footerHint.textContent = lvl.hint || lvl.subtitle;
 
