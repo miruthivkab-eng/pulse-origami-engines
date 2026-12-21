@@ -152,3 +152,24 @@ Complete verified reference for all 30 phases across Level 1 (Awakening Room) an
 - **Pulse Budget:** 2 | **Fold Limit:** 2 | **Blockers:** 1
 - **Objective:** Tight fold budget (2 folds) with polarity split and a patrolling shutter.
 - **Tip:** Slip the pulse past the sliding blade to charge both cores at once.
+
+### Phase 22: Relay Override
+- **Stage:** LEVEL 2 · KINETIC SANCTUM
+- **Creature:** beetle
+- **Pulse Budget:** 2 | **Fold Limit:** Unlimited | **Blockers:** 2
+- **Objective:** A sealed shutter locks the top creature. Hit the relay to raise it permanently.
+- **Tip:** Fold South first so Pulse 1 threads the blade and trips the relay.
+
+### Phase 23: Ricochet Beat
+- **Stage:** LEVEL 2 · KINETIC SANCTUM
+- **Creature:** beetle
+- **Pulse Budget:** 2 | **Fold Limit:** Unlimited | **Blockers:** 2
+- **Objective:** Auto-flip routes pulse 1 South and pulse 2 East — each guarded by a blade.
+- **Tip:** Fold South to begin, time Pulse 1, then time Pulse 2 across the upper lane.
+
+### Phase 24: Sync Chamber
+- **Stage:** LEVEL 2 · KINETIC SANCTUM
+- **Creature:** beetle
+- **Pulse Budget:** 2 | **Fold Limit:** Unlimited | **Blockers:** 1
+- **Objective:** Tight sync window (0.72s) across uneven paths guarded by a blinking shutter.
+- **Tip:** Turn the lower corner North, then launch when the shutter is about to open.
