@@ -45,3 +45,24 @@ Complete verified reference for all 30 phases across Level 1 (Awakening Room) an
 - **Pulse Budget:** 2 | **Fold Limit:** Unlimited | **Blockers:** 0
 - **Objective:** One pulse divides into two origami waves at the harmonic prism.
 - **Tip:** Route the emitter directly into the diamond splitter.
+
+### Phase 7: Twin Echoes
+- **Stage:** LEVEL 1 · AWAKENING ROOM
+- **Creature:** beetle
+- **Pulse Budget:** 2 | **Fold Limit:** Unlimited | **Blockers:** 0
+- **Objective:** This brass beetle needs 2 simultaneous charges before it decays.
+- **Tip:** Split one wave cleanly so both branches strike the beetle together.
+
+### Phase 8: Amber Buffer
+- **Stage:** LEVEL 1 · AWAKENING ROOM
+- **Creature:** beetle
+- **Pulse Budget:** 2 | **Fold Limit:** Unlimited | **Blockers:** 0
+- **Objective:** The hourglass capacitor delays a wave so uneven paths arrive in sync.
+- **Tip:** Flip the lower crease upward so both waves arrive inside the 0.65s window.
+
+### Phase 9: Double Resonance
+- **Stage:** LEVEL 1 · AWAKENING ROOM
+- **Creature:** beetle
+- **Pulse Budget:** 2 | **Fold Limit:** Unlimited | **Blockers:** 0
+- **Objective:** Combine an auto-flip crease with a prism splitter to power three cores.
+- **Tip:** Flip the lower crease East before launching your two pulses.
