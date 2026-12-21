@@ -568,4 +568,14 @@ kbd {
   .brand-title {
     font-size: 12px;
   }
+  .hud-bar {
+    padding: 8px 10px;
+  }
+  .btn {
+    padding: 7px 11px;
+    min-height: 34px;
+  }
+  .card {
+    padding: 20px 18px;
+  }
 }
