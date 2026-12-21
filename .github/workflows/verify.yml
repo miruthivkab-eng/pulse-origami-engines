@@ -1,0 +1,27 @@
+name: Verify 30 Phases
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Syntax check modules
+        run: |
+          node --check js/engine.js
+          node --check js/levels.js
+          node --check js/renderer.js
+          node --check js/audio.js
+          node --check js/main.js
+      - name: Run 30-phase solvability verifier
+        run: node tests/verify_levels.mjs
+      - name: Run engine unit tests
+        run: if [ -f tests/unit_engine.mjs ]; then node tests/unit_engine.mjs; fi
