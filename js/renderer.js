@@ -319,7 +319,28 @@ export class OrigamiRenderer {
       }
     }
 
-    // 14. Subtle awakening golden wash on win
+    // 14. Phase 1 gentle starter callout above the fold panel when untouched
+    if (sim.state.level.id === 1 && sim.state.status === 'playing' && sim.state.foldsUsed === 0) {
+      const firstFold = sim.state.folds[0];
+      if (firstFold) {
+        const fp = this.gridToPx(firstFold.col + 0.5, firstFold.row);
+        const bob = Math.sin(time * 4.2) * 4;
+        ctx.save();
+        ctx.font = `700 ${Math.max(10, Math.round(tile * 0.16))}px Inter, system-ui, sans-serif`;
+        ctx.textAlign = 'center';
+        ctx.fillStyle = PALETTE.vermilion;
+        ctx.fillText('CLICK TO FOLD', fp.x, fp.y - tile * 0.24 + bob);
+        ctx.beginPath();
+        ctx.moveTo(fp.x - 5, fp.y - tile * 0.15 + bob);
+        ctx.lineTo(fp.x + 5, fp.y - tile * 0.15 + bob);
+        ctx.lineTo(fp.x, fp.y - tile * 0.05 + bob);
+        ctx.closePath();
+        ctx.fill();
+        ctx.restore();
+      }
+    }
+
+    // 15. Subtle awakening golden wash on win
     if (sim.state.creatureAwakenAnim > 0) {
       ctx.save();
       ctx.globalAlpha = sim.state.creatureAwakenAnim * 0.18;
